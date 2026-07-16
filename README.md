@@ -4,6 +4,8 @@ A fork-able Obsidian vault that turns Claude Code into your content team: resear
 
 Built and battle-tested by [@gobi_automates](https://instagram.com/gobi_automates). This is the exact system behind posts that pulled 4,000+ likes and 7,000+ comments.
 
+📖 **Prefer a visual walkthrough?** The full illustrated guide (with real dashboard screenshots) is at **[content-os-guide.vercel.app](https://content-os-guide.vercel.app)**.
+
 > **Want the done-for-you version?** The full build-out — trading bots, carousel engine, MCP setup walkthroughs, autodm funnels, and 1-on-1 help — lives inside the Skool community:
 > 👉 **[Make Money With AI — join here](https://www.skool.com/make-money-with-ai-fast-7097/about)**
 
