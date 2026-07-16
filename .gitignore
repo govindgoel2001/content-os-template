@@ -1,0 +1,13 @@
+# secrets
+.env
+.env.*
+
+# obsidian workspace state (keep app.json if you want shared settings)
+.obsidian/workspace*.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+
+# os cruft
+.DS_Store
+Thumbs.db
+node_modules/
